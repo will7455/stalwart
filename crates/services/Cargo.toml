@@ -13,14 +13,14 @@ email = { path = "../email" }
 smtp = { path = "../smtp" }
 jmap_proto = { path = "../jmap-proto" }
 directory = { path =  "../directory" }
-tokio = { version = "1.45", features = ["rt"] }
+tokio = { version = "1.50", features = ["rt"] }
 mail-parser = { version = "0.11", features = ["full_encoding", "rkyv"] }
 serde = { version = "1.0", features = ["derive"]}
 serde_json = "1.0"
 memory-stats = "1.2.0"
 aes-gcm = "0.10.1"
 aes-gcm-siv = "0.11.1"
-rsa = "0.9.2"
+rsa = "0.9.10"
 p256 = { version = "0.13", features = ["ecdh"] }
 hkdf = "0.12.3"
 sha2 = "0.10"
